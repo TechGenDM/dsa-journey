@@ -45,12 +45,13 @@ LeetCode practice happens on my [LeetCode profile](https://leetcode.com/u/TechGe
 
 | Codeforces solved | Current day | Last updated |
 | --- | --- | --- |
-| 19 | Day 7 of 182 | 2026-11-29 |
+| 21 | Day 8 of 182 | 2026-11-30 |
 
 ## Daily log
 
 | Day | Date | Problems |
 | --- | --- | --- |
+| 8 | 2026-11-30 | [50A](codeforces/50A-domino-piling.cpp), [266A](codeforces/266A-stones-on-the-table.cpp) |
 | 7 | 2026-11-29 | Practice: Round 640 (Div. 4): [1352B](codeforces/1352B-same-parity-summands.cpp), [1352C](codeforces/1352C-k-th-not-divisible-by-n.cpp), [1352D](codeforces/1352D-alice-bob-and-candies.cpp), [1352E](codeforces/1352E-special-elements.cpp), [1352F](codeforces/1352F-binary-string-reconstruction.cpp), [1352G](codeforces/1352G-special-permutation.cpp) |
 | 6 | 2026-11-28 | Practice: Round 640 (Div. 4): [1352A](codeforces/1352A-sum-of-round-numbers.cpp) |
 | 5 | 2026-11-27 | Live contest: Round 1138 (Div. 3): [2292A](codeforces/2292A-picnic-for-two.cpp), [2292B](codeforces/2292B-grapefruit-juice.cpp); [281A](codeforces/281A-word-capitalization.cpp), [236A](codeforces/236A-boy-or-girl.cpp) |
@@ -74,9 +75,9 @@ Problems I needed help with. I re-solve each one from scratch after 3 days and a
 | Greedy | 1 | [2292B](codeforces/2292B-grapefruit-juice.cpp) |
 | Hashing | 2 | [236A](codeforces/236A-boy-or-girl.cpp), [1352E](codeforces/1352E-special-elements.cpp) |
 | Implementation | 5 | [158A](codeforces/158A-next-round.cpp), [231A](codeforces/231A-team.cpp), [282A](codeforces/282A-bit-plus-plus.cpp), [263A](codeforces/263A-beautiful-matrix.cpp), [2292A](codeforces/2292A-picnic-for-two.cpp) |
-| Math | 4 | [4A](codeforces/4A-watermelon.cpp), [1352A](codeforces/1352A-sum-of-round-numbers.cpp), [1352B](codeforces/1352B-same-parity-summands.cpp), [1352C](codeforces/1352C-k-th-not-divisible-by-n.cpp) |
+| Math | 5 | [4A](codeforces/4A-watermelon.cpp), [50A](codeforces/50A-domino-piling.cpp), [1352A](codeforces/1352A-sum-of-round-numbers.cpp), [1352B](codeforces/1352B-same-parity-summands.cpp), [1352C](codeforces/1352C-k-th-not-divisible-by-n.cpp) |
 | Sorting | 1 | [339A](codeforces/339A-helpful-maths.cpp) |
-| Strings | 3 | [71A](codeforces/71A-way-too-long-words.cpp), [112A](codeforces/112A-petya-and-strings.cpp), [281A](codeforces/281A-word-capitalization.cpp) |
+| Strings | 4 | [71A](codeforces/71A-way-too-long-words.cpp), [112A](codeforces/112A-petya-and-strings.cpp), [281A](codeforces/281A-word-capitalization.cpp), [266A](codeforces/266A-stones-on-the-table.cpp) |
 | Two pointers | 1 | [1352D](codeforces/1352D-alice-bob-and-candies.cpp) |
 
 ## How each solution is written
