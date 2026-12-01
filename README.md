@@ -20,13 +20,13 @@ LeetCode practice happens on my [LeetCode profile](https://leetcode.com/u/TechGe
 
 ## Goals by 23 May 2027
 
-| Goal | Target |
-| --- | --- |
-| Codeforces rating | Pupil (1200+), stretch Specialist (1400+) |
-| Codeforces problems | 150+ rated problems, 800 to 1400 |
-| LeetCode | ~200 solved, contest rating 1600 |
-| Interviews | Unseen Medium in under 40 minutes, explained out loud |
-| Consistency | A green square every single day |
+| Goal | Target | Now |
+| --- | --- | --- |
+| Codeforces rating | Pupil (1200+), stretch Specialist (1400+) | [See profile](https://codeforces.com/profile/TechGenDM_74) |
+| Codeforces problems | 150+ rated problems, 800 to 1400 | 23 / 150 |
+| LeetCode | ~200 solved, contest rating 1600 | [See profile](https://leetcode.com/u/TechGenDM/) |
+| Interviews | Unseen Medium in under 40 minutes, explained out loud | Mock interviews start in week 21 |
+| Consistency | A green square every single day | 9 / 9 days |
 
 ## The plan
 
@@ -43,9 +43,11 @@ LeetCode practice happens on my [LeetCode profile](https://leetcode.com/u/TechGe
 
 ## Stats
 
-| Codeforces solved | Current day | Last updated |
-| --- | --- | --- |
-| 23 | Day 9 of 182 | 2026-12-01 |
+`█░░░░░░░░░░░░░░░░░░░` **Day 9 of 182** (5%)
+
+| Codeforces solved | Streak | This week | Patterns covered | Contests | Last updated |
+| --- | --- | --- | --- | --- | --- |
+| 23 | 9 days | 4 | 8 / 25 | 1 live, 1 practice | 2026-12-01 |
 
 ## Daily log
 

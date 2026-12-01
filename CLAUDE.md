@@ -40,7 +40,16 @@ When I say "push" (or run /push), you tidy and publish everything I solved since
 Keep these sections, in this order:
 1. Title + one-line intro: "6-month DSA + competitive programming journey (C++), Nov 2026 to May 2027."
 2. Profile links: Codeforces https://codeforces.com/profile/TechGenDM_74 · LeetCode https://leetcode.com/u/TechGenDM/
-3. **Stats**: Codeforces problems solved (count files in `codeforces/`), current day number, last updated date.
+3. **Stats**: a 20-block progress bar line (`█` filled, `░` empty, filled = round(day/182*20), min 1)
+   followed by "**Day N of 182** (P%)", then one table:
+   `| Codeforces solved | Streak | This week | Patterns covered | Contests | Last updated |`
+   - Codeforces solved = count files in `codeforces/`.
+   - Streak = consecutive days up to today that have a Daily log row.
+   - This week = problems solved in the current plan week (Mon to Sun; week 1 starts Mon 23 Nov 2026).
+   - Patterns covered = distinct patterns in the Patterns table / 25 (the list below).
+   - Contests = live contests and practice/virtual rounds, e.g. "1 live, 1 practice".
+   Also keep the **Now** column of the Goals table current (Codeforces problems "N / 150", Consistency
+   "streak / day N days"); leave the profile links and interview row as they are.
    Add one line: "LeetCode practice happens on my LeetCode profile (link above)."
 4. **Daily log** table, newest first: `| Day | Date | Problems |`, problem IDs as links to the files.
    One row per day. If a row for today exists, add to it.
