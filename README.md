@@ -23,10 +23,10 @@ LeetCode practice happens on my [LeetCode profile](https://leetcode.com/u/TechGe
 | Goal | Target | Now |
 | --- | --- | --- |
 | Codeforces rating | Pupil (1200+), stretch Specialist (1400+) | [See profile](https://codeforces.com/profile/TechGenDM_74) |
-| Codeforces problems | 150+ rated problems, 800 to 1400 | 27 / 150 |
+| Codeforces problems | 150+ rated problems, 800 to 1400 | 29 / 150 |
 | LeetCode | ~200 solved, contest rating 1600 | [See profile](https://leetcode.com/u/TechGenDM/) |
 | Interviews | Unseen Medium in under 40 minutes, explained out loud | Mock interviews start in week 21 |
-| Consistency | A green square every single day | 11 / 11 days |
+| Consistency | A green square every single day | 12 / 12 days |
 
 ## The plan
 
@@ -43,16 +43,17 @@ LeetCode practice happens on my [LeetCode profile](https://leetcode.com/u/TechGe
 
 ## Stats
 
-`█░░░░░░░░░░░░░░░░░░░` **Day 11 of 182** (6%)
+`█░░░░░░░░░░░░░░░░░░░` **Day 12 of 182** (7%)
 
 | Codeforces solved | Streak | This week | Patterns covered | Contests | Last updated |
 | --- | --- | --- | --- | --- | --- |
-| 27 | 11 days | 8 | 8 / 25 | 1 live, 1 practice | 2026-12-03 |
+| 29 | 12 days | 10 | 8 / 25 | 1 live, 1 practice | 2026-12-04 |
 
 ## Daily log
 
 | Day | Date | Problems |
 | --- | --- | --- |
+| 12 | 2026-12-04 | [467A](codeforces/467A-george-and-accommodation.cpp), [41A](codeforces/41A-translation.cpp) |
 | 11 | 2026-12-03 | [110A](codeforces/110A-nearly-lucky-number.cpp), [59A](codeforces/59A-word.cpp) |
 | 10 | 2026-12-02 | [617A](codeforces/617A-elephant.cpp), [977A](codeforces/977A-wrong-subtraction.cpp) |
 | 9 | 2026-12-01 | [791A](codeforces/791A-bear-and-big-brother.cpp), [546A](codeforces/546A-soldier-and-bananas.cpp) |
@@ -79,10 +80,10 @@ Problems I needed help with. I re-solve each one from scratch after 3 days and a
 | Constructive | 2 | [1352F](codeforces/1352F-binary-string-reconstruction.cpp), [1352G](codeforces/1352G-special-permutation.cpp) |
 | Greedy | 1 | [2292B](codeforces/2292B-grapefruit-juice.cpp) |
 | Hashing | 2 | [236A](codeforces/236A-boy-or-girl.cpp), [1352E](codeforces/1352E-special-elements.cpp) |
-| Implementation | 8 | [158A](codeforces/158A-next-round.cpp), [231A](codeforces/231A-team.cpp), [282A](codeforces/282A-bit-plus-plus.cpp), [263A](codeforces/263A-beautiful-matrix.cpp), [2292A](codeforces/2292A-picnic-for-two.cpp), [791A](codeforces/791A-bear-and-big-brother.cpp), [977A](codeforces/977A-wrong-subtraction.cpp), [110A](codeforces/110A-nearly-lucky-number.cpp) |
+| Implementation | 9 | [158A](codeforces/158A-next-round.cpp), [231A](codeforces/231A-team.cpp), [282A](codeforces/282A-bit-plus-plus.cpp), [263A](codeforces/263A-beautiful-matrix.cpp), [2292A](codeforces/2292A-picnic-for-two.cpp), [791A](codeforces/791A-bear-and-big-brother.cpp), [977A](codeforces/977A-wrong-subtraction.cpp), [110A](codeforces/110A-nearly-lucky-number.cpp), [467A](codeforces/467A-george-and-accommodation.cpp) |
 | Math | 7 | [4A](codeforces/4A-watermelon.cpp), [50A](codeforces/50A-domino-piling.cpp), [546A](codeforces/546A-soldier-and-bananas.cpp), [617A](codeforces/617A-elephant.cpp), [1352A](codeforces/1352A-sum-of-round-numbers.cpp), [1352B](codeforces/1352B-same-parity-summands.cpp), [1352C](codeforces/1352C-k-th-not-divisible-by-n.cpp) |
 | Sorting | 1 | [339A](codeforces/339A-helpful-maths.cpp) |
-| Strings | 5 | [71A](codeforces/71A-way-too-long-words.cpp), [112A](codeforces/112A-petya-and-strings.cpp), [281A](codeforces/281A-word-capitalization.cpp), [266A](codeforces/266A-stones-on-the-table.cpp), [59A](codeforces/59A-word.cpp) |
+| Strings | 6 | [71A](codeforces/71A-way-too-long-words.cpp), [112A](codeforces/112A-petya-and-strings.cpp), [281A](codeforces/281A-word-capitalization.cpp), [266A](codeforces/266A-stones-on-the-table.cpp), [59A](codeforces/59A-word.cpp), [41A](codeforces/41A-translation.cpp) |
 | Two pointers | 1 | [1352D](codeforces/1352D-alice-bob-and-candies.cpp) |
 
 ## How each solution is written
