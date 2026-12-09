@@ -23,10 +23,10 @@ LeetCode practice happens on my [LeetCode profile](https://leetcode.com/u/TechGe
 | Goal | Target | Now |
 | --- | --- | --- |
 | Codeforces rating | Pupil (1200+), stretch Specialist (1400+) | [See profile](https://codeforces.com/profile/TechGenDM_74) |
-| Codeforces problems | 150+ rated problems, 800 to 1400 | 36 / 150 |
+| Codeforces problems | 150+ rated problems, 800 to 1400 | 38 / 150 |
 | LeetCode | ~200 solved, contest rating 1600 | [See profile](https://leetcode.com/u/TechGenDM/) |
 | Interviews | Unseen Medium in under 40 minutes, explained out loud | Mock interviews start in week 21 |
-| Consistency | A green square every single day | 16 / 16 days |
+| Consistency | A green square every single day | 17 / 17 days |
 
 ## The plan
 
@@ -43,16 +43,17 @@ LeetCode practice happens on my [LeetCode profile](https://leetcode.com/u/TechGe
 
 ## Stats
 
-`██░░░░░░░░░░░░░░░░░░` **Day 16 of 182** (9%)
+`██░░░░░░░░░░░░░░░░░░` **Day 17 of 182** (9%)
 
 | Codeforces solved | Streak | This week | Patterns covered | Contests | Last updated |
 | --- | --- | --- | --- | --- | --- |
-| 36 | 16 days | 4 | 9 / 25 | 2 live, 1 practice | 2026-12-08 |
+| 38 | 17 days | 6 | 9 / 25 | 2 live, 1 practice | 2026-12-09 |
 
 ## Daily log
 
 | Day | Date | Problems |
 | --- | --- | --- |
+| 17 | 2026-12-09 | [1343A](codeforces/1343A-candies.cpp), [1324A](codeforces/1324A-yet-another-tetris-problem.cpp) |
 | 16 | 2026-12-08 | [1335A](codeforces/1335A-candies-and-two-sisters.cpp), [1328A](codeforces/1328A-divisibility-problem.cpp) |
 | 15 | 2026-12-07 | [734A](codeforces/734A-anton-and-danik.cpp), [443A](codeforces/443A-anton-and-letters.cpp) |
 | 14 | 2026-12-06 | Upsolve: Round 1139 (Div. 2): [2294C](codeforces/2294C-double-split-experiment.cpp) |
@@ -85,7 +86,7 @@ Problems I needed help with. I re-solve each one from scratch after 3 days and a
 | Greedy | 1 | [2292B](codeforces/2292B-grapefruit-juice.cpp) |
 | Hashing | 3 | [236A](codeforces/236A-boy-or-girl.cpp), [1352E](codeforces/1352E-special-elements.cpp), [443A](codeforces/443A-anton-and-letters.cpp) |
 | Implementation | 10 | [158A](codeforces/158A-next-round.cpp), [231A](codeforces/231A-team.cpp), [282A](codeforces/282A-bit-plus-plus.cpp), [263A](codeforces/263A-beautiful-matrix.cpp), [2292A](codeforces/2292A-picnic-for-two.cpp), [791A](codeforces/791A-bear-and-big-brother.cpp), [977A](codeforces/977A-wrong-subtraction.cpp), [110A](codeforces/110A-nearly-lucky-number.cpp), [467A](codeforces/467A-george-and-accommodation.cpp), [734A](codeforces/734A-anton-and-danik.cpp) |
-| Math | 10 | [4A](codeforces/4A-watermelon.cpp), [50A](codeforces/50A-domino-piling.cpp), [546A](codeforces/546A-soldier-and-bananas.cpp), [617A](codeforces/617A-elephant.cpp), [1352A](codeforces/1352A-sum-of-round-numbers.cpp), [1352B](codeforces/1352B-same-parity-summands.cpp), [1352C](codeforces/1352C-k-th-not-divisible-by-n.cpp), [2294B](codeforces/2294B-koshary-ii.cpp), [1335A](codeforces/1335A-candies-and-two-sisters.cpp), [1328A](codeforces/1328A-divisibility-problem.cpp) |
+| Math | 12 | [4A](codeforces/4A-watermelon.cpp), [50A](codeforces/50A-domino-piling.cpp), [546A](codeforces/546A-soldier-and-bananas.cpp), [617A](codeforces/617A-elephant.cpp), [1352A](codeforces/1352A-sum-of-round-numbers.cpp), [1352B](codeforces/1352B-same-parity-summands.cpp), [1352C](codeforces/1352C-k-th-not-divisible-by-n.cpp), [2294B](codeforces/2294B-koshary-ii.cpp), [1335A](codeforces/1335A-candies-and-two-sisters.cpp), [1328A](codeforces/1328A-divisibility-problem.cpp), [1343A](codeforces/1343A-candies.cpp), [1324A](codeforces/1324A-yet-another-tetris-problem.cpp) |
 | Prefix sums | 1 | [2294C](codeforces/2294C-double-split-experiment.cpp) |
 | Sorting | 1 | [339A](codeforces/339A-helpful-maths.cpp) |
 | Strings | 7 | [71A](codeforces/71A-way-too-long-words.cpp), [112A](codeforces/112A-petya-and-strings.cpp), [281A](codeforces/281A-word-capitalization.cpp), [266A](codeforces/266A-stones-on-the-table.cpp), [59A](codeforces/59A-word.cpp), [41A](codeforces/41A-translation.cpp), [2294A](codeforces/2294A-domino-string.cpp) |
