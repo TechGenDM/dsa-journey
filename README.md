@@ -23,7 +23,7 @@ LeetCode practice happens on my [LeetCode profile](https://leetcode.com/u/TechGe
 | Goal | Target | Now |
 | --- | --- | --- |
 | Codeforces rating | Pupil (1200+), stretch Specialist (1400+) | [See profile](https://codeforces.com/profile/TechGenDM_74) |
-| Codeforces problems | 150+ rated problems, 800 to 1400 | 42 / 150 |
+| Codeforces problems | 150+ rated problems, 800 to 1400 | 46 / 150 |
 | LeetCode | ~200 solved, contest rating 1600 | [See profile](https://leetcode.com/u/TechGenDM/) |
 | Interviews | Unseen Medium in under 40 minutes, explained out loud | Mock interviews start in week 21 |
 | Consistency | A green square every single day | 19 / 19 days |
@@ -47,13 +47,13 @@ LeetCode practice happens on my [LeetCode profile](https://leetcode.com/u/TechGe
 
 | Codeforces solved | Streak | This week | Patterns covered | Contests | Last updated |
 | --- | --- | --- | --- | --- | --- |
-| 42 | 19 days | 10 | 9 / 25 | 2 live, 1 practice | 2026-12-11 |
+| 46 | 19 days | 14 | 9 / 25 | 3 live, 1 practice | 2026-12-11 |
 
 ## Daily log
 
 | Day | Date | Problems |
 | --- | --- | --- |
-| 19 | 2026-12-11 | [1374A](codeforces/1374A-required-remainder.cpp), [1367A](codeforces/1367A-short-substrings.cpp) |
+| 19 | 2026-12-11 | Live contest: Round 1140 (Div. 3): [2295A](codeforces/2295A-keys-and-lockers.cpp), [2295B](codeforces/2295B-banana-boxes.cpp), [2295C](codeforces/2295C-tedious-problem.cpp), [2295D](codeforces/2295D-big-jumps.cpp); [1374A](codeforces/1374A-required-remainder.cpp), [1367A](codeforces/1367A-short-substrings.cpp) |
 | 18 | 2026-12-10 | [1360A](codeforces/1360A-minimal-square.cpp), [1353A](codeforces/1353A-most-unstable-array.cpp) |
 | 17 | 2026-12-09 | [1343A](codeforces/1343A-candies.cpp), [1324A](codeforces/1324A-yet-another-tetris-problem.cpp) |
 | 16 | 2026-12-08 | [1335A](codeforces/1335A-candies-and-two-sisters.cpp), [1328A](codeforces/1328A-divisibility-problem.cpp) |
@@ -85,10 +85,10 @@ Problems I needed help with. I re-solve each one from scratch after 3 days and a
 | Pattern | Count | Problems |
 | --- | --- | --- |
 | Constructive | 2 | [1352F](codeforces/1352F-binary-string-reconstruction.cpp), [1352G](codeforces/1352G-special-permutation.cpp) |
-| Greedy | 1 | [2292B](codeforces/2292B-grapefruit-juice.cpp) |
+| Greedy | 2 | [2292B](codeforces/2292B-grapefruit-juice.cpp), [2295C](codeforces/2295C-tedious-problem.cpp) |
 | Hashing | 3 | [236A](codeforces/236A-boy-or-girl.cpp), [1352E](codeforces/1352E-special-elements.cpp), [443A](codeforces/443A-anton-and-letters.cpp) |
-| Implementation | 10 | [158A](codeforces/158A-next-round.cpp), [231A](codeforces/231A-team.cpp), [282A](codeforces/282A-bit-plus-plus.cpp), [263A](codeforces/263A-beautiful-matrix.cpp), [2292A](codeforces/2292A-picnic-for-two.cpp), [791A](codeforces/791A-bear-and-big-brother.cpp), [977A](codeforces/977A-wrong-subtraction.cpp), [110A](codeforces/110A-nearly-lucky-number.cpp), [467A](codeforces/467A-george-and-accommodation.cpp), [734A](codeforces/734A-anton-and-danik.cpp) |
-| Math | 15 | [4A](codeforces/4A-watermelon.cpp), [50A](codeforces/50A-domino-piling.cpp), [546A](codeforces/546A-soldier-and-bananas.cpp), [617A](codeforces/617A-elephant.cpp), [1352A](codeforces/1352A-sum-of-round-numbers.cpp), [1352B](codeforces/1352B-same-parity-summands.cpp), [1352C](codeforces/1352C-k-th-not-divisible-by-n.cpp), [2294B](codeforces/2294B-koshary-ii.cpp), [1335A](codeforces/1335A-candies-and-two-sisters.cpp), [1328A](codeforces/1328A-divisibility-problem.cpp), [1343A](codeforces/1343A-candies.cpp), [1324A](codeforces/1324A-yet-another-tetris-problem.cpp), [1360A](codeforces/1360A-minimal-square.cpp), [1353A](codeforces/1353A-most-unstable-array.cpp), [1374A](codeforces/1374A-required-remainder.cpp) |
+| Implementation | 12 | [158A](codeforces/158A-next-round.cpp), [231A](codeforces/231A-team.cpp), [282A](codeforces/282A-bit-plus-plus.cpp), [263A](codeforces/263A-beautiful-matrix.cpp), [2292A](codeforces/2292A-picnic-for-two.cpp), [791A](codeforces/791A-bear-and-big-brother.cpp), [977A](codeforces/977A-wrong-subtraction.cpp), [110A](codeforces/110A-nearly-lucky-number.cpp), [467A](codeforces/467A-george-and-accommodation.cpp), [734A](codeforces/734A-anton-and-danik.cpp), [2295B](codeforces/2295B-banana-boxes.cpp), [2295D](codeforces/2295D-big-jumps.cpp) |
+| Math | 16 | [4A](codeforces/4A-watermelon.cpp), [50A](codeforces/50A-domino-piling.cpp), [546A](codeforces/546A-soldier-and-bananas.cpp), [617A](codeforces/617A-elephant.cpp), [1352A](codeforces/1352A-sum-of-round-numbers.cpp), [1352B](codeforces/1352B-same-parity-summands.cpp), [1352C](codeforces/1352C-k-th-not-divisible-by-n.cpp), [2294B](codeforces/2294B-koshary-ii.cpp), [1335A](codeforces/1335A-candies-and-two-sisters.cpp), [1328A](codeforces/1328A-divisibility-problem.cpp), [1343A](codeforces/1343A-candies.cpp), [1324A](codeforces/1324A-yet-another-tetris-problem.cpp), [1360A](codeforces/1360A-minimal-square.cpp), [1353A](codeforces/1353A-most-unstable-array.cpp), [1374A](codeforces/1374A-required-remainder.cpp), [2295A](codeforces/2295A-keys-and-lockers.cpp) |
 | Prefix sums | 1 | [2294C](codeforces/2294C-double-split-experiment.cpp) |
 | Sorting | 1 | [339A](codeforces/339A-helpful-maths.cpp) |
 | Strings | 8 | [71A](codeforces/71A-way-too-long-words.cpp), [112A](codeforces/112A-petya-and-strings.cpp), [281A](codeforces/281A-word-capitalization.cpp), [266A](codeforces/266A-stones-on-the-table.cpp), [59A](codeforces/59A-word.cpp), [41A](codeforces/41A-translation.cpp), [2294A](codeforces/2294A-domino-string.cpp), [1367A](codeforces/1367A-short-substrings.cpp) |
