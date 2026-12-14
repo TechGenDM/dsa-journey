@@ -23,10 +23,10 @@ LeetCode practice happens on my [LeetCode profile](https://leetcode.com/u/TechGe
 | Goal | Target | Now |
 | --- | --- | --- |
 | Codeforces rating | Pupil (1200+), stretch Specialist (1400+) | [See profile](https://codeforces.com/profile/TechGenDM_74) |
-| Codeforces problems | 150+ rated problems, 800 to 1400 | 52 / 150 |
+| Codeforces problems | 150+ rated problems, 800 to 1400 | 54 / 150 |
 | LeetCode | ~200 solved, contest rating 1600 | [See profile](https://leetcode.com/u/TechGenDM/) |
 | Interviews | Unseen Medium in under 40 minutes, explained out loud | Mock interviews start in week 21 |
-| Consistency | A green square every single day | 21 / 21 days |
+| Consistency | A green square every single day | 22 / 22 days |
 
 ## The plan
 
@@ -43,16 +43,17 @@ LeetCode practice happens on my [LeetCode profile](https://leetcode.com/u/TechGe
 
 ## Stats
 
-`██░░░░░░░░░░░░░░░░░░` **Day 21 of 182** (12%)
+`██░░░░░░░░░░░░░░░░░░` **Day 22 of 182** (12%)
 
 | Codeforces solved | Streak | This week | Patterns covered | Contests | Last updated |
 | --- | --- | --- | --- | --- | --- |
-| 52 | 21 days | 20 | 10 / 25 | 3 live, 2 practice | 2026-12-13 |
+| 54 | 22 days | 2 | 10 / 25 | 4 live, 2 practice | 2026-12-14 |
 
 ## Daily log
 
 | Day | Date | Problems |
 | --- | --- | --- |
+| 22 | 2026-12-14 | Live contest: Educational Round 197 (Div. 2): [2293A](codeforces/2293A-sticky-key.cpp), [2293B](codeforces/2293B-divisibility-and-xor.cpp) |
 | 21 | 2026-12-13 | Practice: Round 799 (Div. 4): [1692E](codeforces/1692E-binary-deque.cpp), [1692F](codeforces/1692F-3sum.cpp) |
 | 20 | 2026-12-12 | Practice: Round 799 (Div. 4): [1692A](codeforces/1692A-marathon.cpp), [1692B](codeforces/1692B-all-distinct.cpp), [1692C](codeforces/1692C-wheres-the-bishop.cpp), [1692D](codeforces/1692D-the-clock.cpp) |
 | 19 | 2026-12-11 | Live contest: Round 1140 (Div. 3): [2295A](codeforces/2295A-keys-and-lockers.cpp), [2295B](codeforces/2295B-banana-boxes.cpp), [2295C](codeforces/2295C-tedious-problem.cpp), [2295D](codeforces/2295D-big-jumps.cpp); [1374A](codeforces/1374A-required-remainder.cpp), [1367A](codeforces/1367A-short-substrings.cpp) |
@@ -86,7 +87,7 @@ Problems I needed help with. I re-solve each one from scratch after 3 days and a
 
 | Pattern | Count | Problems |
 | --- | --- | --- |
-| Constructive | 2 | [1352F](codeforces/1352F-binary-string-reconstruction.cpp), [1352G](codeforces/1352G-special-permutation.cpp) |
+| Constructive | 3 | [1352F](codeforces/1352F-binary-string-reconstruction.cpp), [1352G](codeforces/1352G-special-permutation.cpp), [2293B](codeforces/2293B-divisibility-and-xor.cpp) |
 | Greedy | 2 | [2292B](codeforces/2292B-grapefruit-juice.cpp), [2295C](codeforces/2295C-tedious-problem.cpp) |
 | Hashing | 4 | [236A](codeforces/236A-boy-or-girl.cpp), [1352E](codeforces/1352E-special-elements.cpp), [443A](codeforces/443A-anton-and-letters.cpp), [1692B](codeforces/1692B-all-distinct.cpp) |
 | Implementation | 15 | [158A](codeforces/158A-next-round.cpp), [231A](codeforces/231A-team.cpp), [282A](codeforces/282A-bit-plus-plus.cpp), [263A](codeforces/263A-beautiful-matrix.cpp), [2292A](codeforces/2292A-picnic-for-two.cpp), [791A](codeforces/791A-bear-and-big-brother.cpp), [977A](codeforces/977A-wrong-subtraction.cpp), [110A](codeforces/110A-nearly-lucky-number.cpp), [467A](codeforces/467A-george-and-accommodation.cpp), [734A](codeforces/734A-anton-and-danik.cpp), [2295B](codeforces/2295B-banana-boxes.cpp), [2295D](codeforces/2295D-big-jumps.cpp), [1692A](codeforces/1692A-marathon.cpp), [1692C](codeforces/1692C-wheres-the-bishop.cpp), [1692D](codeforces/1692D-the-clock.cpp) |
@@ -94,7 +95,7 @@ Problems I needed help with. I re-solve each one from scratch after 3 days and a
 | Prefix sums | 1 | [2294C](codeforces/2294C-double-split-experiment.cpp) |
 | Sliding window | 1 | [1692E](codeforces/1692E-binary-deque.cpp) |
 | Sorting | 1 | [339A](codeforces/339A-helpful-maths.cpp) |
-| Strings | 8 | [71A](codeforces/71A-way-too-long-words.cpp), [112A](codeforces/112A-petya-and-strings.cpp), [281A](codeforces/281A-word-capitalization.cpp), [266A](codeforces/266A-stones-on-the-table.cpp), [59A](codeforces/59A-word.cpp), [41A](codeforces/41A-translation.cpp), [2294A](codeforces/2294A-domino-string.cpp), [1367A](codeforces/1367A-short-substrings.cpp) |
+| Strings | 9 | [71A](codeforces/71A-way-too-long-words.cpp), [112A](codeforces/112A-petya-and-strings.cpp), [281A](codeforces/281A-word-capitalization.cpp), [266A](codeforces/266A-stones-on-the-table.cpp), [59A](codeforces/59A-word.cpp), [41A](codeforces/41A-translation.cpp), [2294A](codeforces/2294A-domino-string.cpp), [1367A](codeforces/1367A-short-substrings.cpp), [2293A](codeforces/2293A-sticky-key.cpp) |
 | Two pointers | 1 | [1352D](codeforces/1352D-alice-bob-and-candies.cpp) |
 
 ## How each solution is written
