@@ -23,10 +23,10 @@ LeetCode practice happens on my [LeetCode profile](https://leetcode.com/u/TechGe
 | Goal | Target | Now |
 | --- | --- | --- |
 | Codeforces rating | Pupil (1200+), stretch Specialist (1400+) | [See profile](https://codeforces.com/profile/TechGenDM_74) |
-| Codeforces problems | 150+ rated problems, 800 to 1400 | 54 / 150 |
+| Codeforces problems | 150+ rated problems, 800 to 1400 | 57 / 150 |
 | LeetCode | ~200 solved, contest rating 1600 | [See profile](https://leetcode.com/u/TechGenDM/) |
 | Interviews | Unseen Medium in under 40 minutes, explained out loud | Mock interviews start in week 21 |
-| Consistency | A green square every single day | 22 / 22 days |
+| Consistency | A green square every single day | 23 / 23 days |
 
 ## The plan
 
@@ -43,16 +43,17 @@ LeetCode practice happens on my [LeetCode profile](https://leetcode.com/u/TechGe
 
 ## Stats
 
-`██░░░░░░░░░░░░░░░░░░` **Day 22 of 182** (12%)
+`███░░░░░░░░░░░░░░░░░` **Day 23 of 182** (13%)
 
 | Codeforces solved | Streak | This week | Patterns covered | Contests | Last updated |
 | --- | --- | --- | --- | --- | --- |
-| 54 | 22 days | 2 | 10 / 25 | 4 live, 2 practice | 2026-12-14 |
+| 57 | 23 days | 5 | 10 / 25 | 4 live, 3 practice | 2026-12-15 |
 
 ## Daily log
 
 | Day | Date | Problems |
 | --- | --- | --- |
+| 23 | 2026-12-15 | Practice: Round 1141 (Div. 2): [2297A](codeforces/2297A-insert-a-number.cpp), [2297B](codeforces/2297B-cut-by-gcd.cpp), [2297D1](codeforces/2297D1-add-and-protect-easy-version.cpp) |
 | 22 | 2026-12-14 | Live contest: Educational Round 197 (Div. 2): [2293A](codeforces/2293A-sticky-key.cpp), [2293B](codeforces/2293B-divisibility-and-xor.cpp) |
 | 21 | 2026-12-13 | Practice: Round 799 (Div. 4): [1692E](codeforces/1692E-binary-deque.cpp), [1692F](codeforces/1692F-3sum.cpp) |
 | 20 | 2026-12-12 | Practice: Round 799 (Div. 4): [1692A](codeforces/1692A-marathon.cpp), [1692B](codeforces/1692B-all-distinct.cpp), [1692C](codeforces/1692C-wheres-the-bishop.cpp), [1692D](codeforces/1692D-the-clock.cpp) |
@@ -88,10 +89,10 @@ Problems I needed help with. I re-solve each one from scratch after 3 days and a
 | Pattern | Count | Problems |
 | --- | --- | --- |
 | Constructive | 3 | [1352F](codeforces/1352F-binary-string-reconstruction.cpp), [1352G](codeforces/1352G-special-permutation.cpp), [2293B](codeforces/2293B-divisibility-and-xor.cpp) |
-| Greedy | 2 | [2292B](codeforces/2292B-grapefruit-juice.cpp), [2295C](codeforces/2295C-tedious-problem.cpp) |
+| Greedy | 3 | [2292B](codeforces/2292B-grapefruit-juice.cpp), [2295C](codeforces/2295C-tedious-problem.cpp), [2297A](codeforces/2297A-insert-a-number.cpp) |
 | Hashing | 4 | [236A](codeforces/236A-boy-or-girl.cpp), [1352E](codeforces/1352E-special-elements.cpp), [443A](codeforces/443A-anton-and-letters.cpp), [1692B](codeforces/1692B-all-distinct.cpp) |
 | Implementation | 15 | [158A](codeforces/158A-next-round.cpp), [231A](codeforces/231A-team.cpp), [282A](codeforces/282A-bit-plus-plus.cpp), [263A](codeforces/263A-beautiful-matrix.cpp), [2292A](codeforces/2292A-picnic-for-two.cpp), [791A](codeforces/791A-bear-and-big-brother.cpp), [977A](codeforces/977A-wrong-subtraction.cpp), [110A](codeforces/110A-nearly-lucky-number.cpp), [467A](codeforces/467A-george-and-accommodation.cpp), [734A](codeforces/734A-anton-and-danik.cpp), [2295B](codeforces/2295B-banana-boxes.cpp), [2295D](codeforces/2295D-big-jumps.cpp), [1692A](codeforces/1692A-marathon.cpp), [1692C](codeforces/1692C-wheres-the-bishop.cpp), [1692D](codeforces/1692D-the-clock.cpp) |
-| Math | 17 | [4A](codeforces/4A-watermelon.cpp), [50A](codeforces/50A-domino-piling.cpp), [546A](codeforces/546A-soldier-and-bananas.cpp), [617A](codeforces/617A-elephant.cpp), [1352A](codeforces/1352A-sum-of-round-numbers.cpp), [1352B](codeforces/1352B-same-parity-summands.cpp), [1352C](codeforces/1352C-k-th-not-divisible-by-n.cpp), [2294B](codeforces/2294B-koshary-ii.cpp), [1335A](codeforces/1335A-candies-and-two-sisters.cpp), [1328A](codeforces/1328A-divisibility-problem.cpp), [1343A](codeforces/1343A-candies.cpp), [1324A](codeforces/1324A-yet-another-tetris-problem.cpp), [1360A](codeforces/1360A-minimal-square.cpp), [1353A](codeforces/1353A-most-unstable-array.cpp), [1374A](codeforces/1374A-required-remainder.cpp), [2295A](codeforces/2295A-keys-and-lockers.cpp), [1692F](codeforces/1692F-3sum.cpp) |
+| Math | 19 | [4A](codeforces/4A-watermelon.cpp), [50A](codeforces/50A-domino-piling.cpp), [546A](codeforces/546A-soldier-and-bananas.cpp), [617A](codeforces/617A-elephant.cpp), [1352A](codeforces/1352A-sum-of-round-numbers.cpp), [1352B](codeforces/1352B-same-parity-summands.cpp), [1352C](codeforces/1352C-k-th-not-divisible-by-n.cpp), [2294B](codeforces/2294B-koshary-ii.cpp), [1335A](codeforces/1335A-candies-and-two-sisters.cpp), [1328A](codeforces/1328A-divisibility-problem.cpp), [1343A](codeforces/1343A-candies.cpp), [1324A](codeforces/1324A-yet-another-tetris-problem.cpp), [1360A](codeforces/1360A-minimal-square.cpp), [1353A](codeforces/1353A-most-unstable-array.cpp), [1374A](codeforces/1374A-required-remainder.cpp), [2295A](codeforces/2295A-keys-and-lockers.cpp), [1692F](codeforces/1692F-3sum.cpp), [2297B](codeforces/2297B-cut-by-gcd.cpp), [2297D1](codeforces/2297D1-add-and-protect-easy-version.cpp) |
 | Prefix sums | 1 | [2294C](codeforces/2294C-double-split-experiment.cpp) |
 | Sliding window | 1 | [1692E](codeforces/1692E-binary-deque.cpp) |
 | Sorting | 1 | [339A](codeforces/339A-helpful-maths.cpp) |
