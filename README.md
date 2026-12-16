@@ -26,7 +26,7 @@ LeetCode practice happens on my [LeetCode profile](https://leetcode.com/u/TechGe
 | Codeforces problems | 150+ rated problems, 800 to 1400 | 57 / 150 |
 | LeetCode | ~200 solved, contest rating 1600 | [See profile](https://leetcode.com/u/TechGenDM/) |
 | Interviews | Unseen Medium in under 40 minutes, explained out loud | Mock interviews start in week 21 |
-| Consistency | A green square every single day | 23 / 23 days |
+| Consistency | A green square every single day | 24 / 24 days |
 
 ## The plan
 
@@ -43,16 +43,17 @@ LeetCode practice happens on my [LeetCode profile](https://leetcode.com/u/TechGe
 
 ## Stats
 
-`███░░░░░░░░░░░░░░░░░` **Day 23 of 182** (13%)
+`███░░░░░░░░░░░░░░░░░` **Day 24 of 182** (13%)
 
 | Codeforces solved | Streak | This week | Patterns covered | Contests | Last updated |
 | --- | --- | --- | --- | --- | --- |
-| 57 | 23 days | 5 | 10 / 25 | 4 live, 3 practice | 2026-12-15 |
+| 57 | 24 days | 5 | 10 / 25 | 4 live, 3 practice | 2026-12-16 |
 
 ## Daily log
 
 | Day | Date | Problems |
 | --- | --- | --- |
+| 24 | 2026-12-16 | Re-solve: Round 1141 (Div. 2): [2297D1](codeforces/2297D1-add-and-protect-easy-version.cpp) |
 | 23 | 2026-12-15 | Practice: Round 1141 (Div. 2): [2297A](codeforces/2297A-insert-a-number.cpp), [2297B](codeforces/2297B-cut-by-gcd.cpp), [2297D1](codeforces/2297D1-add-and-protect-easy-version.cpp) |
 | 22 | 2026-12-14 | Live contest: Educational Round 197 (Div. 2): [2293A](codeforces/2293A-sticky-key.cpp), [2293B](codeforces/2293B-divisibility-and-xor.cpp) |
 | 21 | 2026-12-13 | Practice: Round 799 (Div. 4): [1692E](codeforces/1692E-binary-deque.cpp), [1692F](codeforces/1692F-3sum.cpp) |
