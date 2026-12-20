@@ -2,7 +2,7 @@
 // Pattern: Strings
 // Idea: Lowercase the 3-letter string, then check that it spells "yes".
 // Time: O(1) per test  Space: O(1)
-// Solved: 2026-12-20 (Day 28)
+// Solved: 2026-12-19 (Day 27)
 
 #include <bits/stdc++.h>
 using namespace std;
