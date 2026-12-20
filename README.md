@@ -23,10 +23,10 @@ LeetCode practice happens on my [LeetCode profile](https://leetcode.com/u/TechGe
 | Goal | Target | Now |
 | --- | --- | --- |
 | Codeforces rating | Pupil (1200+), stretch Specialist (1400+) | [See profile](https://codeforces.com/profile/TechGenDM_74) |
-| Codeforces problems | 150+ rated problems, 800 to 1400 | 65 / 150 |
+| Codeforces problems | 150+ rated problems, 800 to 1400 | 67 / 150 |
 | LeetCode | ~200 solved, contest rating 1600 | [See profile](https://leetcode.com/u/TechGenDM/) |
 | Interviews | Unseen Medium in under 40 minutes, explained out loud | Mock interviews start in week 21 |
-| Consistency | A green square every single day | 26 / 26 days |
+| Consistency | A green square every single day | 28 / 28 days |
 
 ## The plan
 
@@ -43,16 +43,18 @@ LeetCode practice happens on my [LeetCode profile](https://leetcode.com/u/TechGe
 
 ## Stats
 
-`███░░░░░░░░░░░░░░░░░` **Day 26 of 182** (14%)
+`███░░░░░░░░░░░░░░░░░` **Day 28 of 182** (15%)
 
 | Codeforces solved | Streak | This week | Patterns covered | Contests | Last updated |
 | --- | --- | --- | --- | --- | --- |
-| 65 | 26 days | 13 | 10 / 25 | 4 live, 3 practice | 2026-12-18 |
+| 67 | 28 days | 15 | 10 / 25 | 4 live, 4 practice | 2026-12-20 |
 
 ## Daily log
 
 | Day | Date | Problems |
 | --- | --- | --- |
+| 28 | 2026-12-20 | Practice: Round 806 (Div. 4): [1703B](codeforces/1703B-icpc-balloons.cpp) |
+| 27 | 2026-12-19 | Practice: Round 806 (Div. 4): [1703A](codeforces/1703A-yes-or-yes.cpp) |
 | 26 | 2026-12-18 | [1490A](codeforces/1490A-dense-array.cpp), [1520A](codeforces/1520A-do-not-be-distracted.cpp), [1512A](codeforces/1512A-spy-detected.cpp) |
 | 25 | 2026-12-17 | [1433A](codeforces/1433A-boring-apartments.cpp), [1475A](codeforces/1475A-odd-divisor.cpp), [1399A](codeforces/1399A-remove-smallest.cpp), [1385A](codeforces/1385A-three-pairwise-maximums.cpp), [1409A](codeforces/1409A-yet-another-two-integers-problem.cpp) |
 | 24 | 2026-12-16 | Re-solve: Round 1141 (Div. 2): [2297D1](codeforces/2297D1-add-and-protect-easy-version.cpp) |
@@ -93,13 +95,13 @@ Problems I needed help with. I re-solve each one from scratch after 3 days and a
 | --- | --- | --- |
 | Constructive | 3 | [1352F](codeforces/1352F-binary-string-reconstruction.cpp), [1352G](codeforces/1352G-special-permutation.cpp), [2293B](codeforces/2293B-divisibility-and-xor.cpp) |
 | Greedy | 4 | [2292B](codeforces/2292B-grapefruit-juice.cpp), [2295C](codeforces/2295C-tedious-problem.cpp), [2297A](codeforces/2297A-insert-a-number.cpp), [1490A](codeforces/1490A-dense-array.cpp) |
-| Hashing | 5 | [236A](codeforces/236A-boy-or-girl.cpp), [1352E](codeforces/1352E-special-elements.cpp), [443A](codeforces/443A-anton-and-letters.cpp), [1692B](codeforces/1692B-all-distinct.cpp), [1520A](codeforces/1520A-do-not-be-distracted.cpp) |
+| Hashing | 6 | [236A](codeforces/236A-boy-or-girl.cpp), [1352E](codeforces/1352E-special-elements.cpp), [443A](codeforces/443A-anton-and-letters.cpp), [1692B](codeforces/1692B-all-distinct.cpp), [1520A](codeforces/1520A-do-not-be-distracted.cpp), [1703B](codeforces/1703B-icpc-balloons.cpp) |
 | Implementation | 16 | [158A](codeforces/158A-next-round.cpp), [231A](codeforces/231A-team.cpp), [282A](codeforces/282A-bit-plus-plus.cpp), [263A](codeforces/263A-beautiful-matrix.cpp), [2292A](codeforces/2292A-picnic-for-two.cpp), [791A](codeforces/791A-bear-and-big-brother.cpp), [977A](codeforces/977A-wrong-subtraction.cpp), [110A](codeforces/110A-nearly-lucky-number.cpp), [467A](codeforces/467A-george-and-accommodation.cpp), [734A](codeforces/734A-anton-and-danik.cpp), [2295B](codeforces/2295B-banana-boxes.cpp), [2295D](codeforces/2295D-big-jumps.cpp), [1692A](codeforces/1692A-marathon.cpp), [1692C](codeforces/1692C-wheres-the-bishop.cpp), [1692D](codeforces/1692D-the-clock.cpp), [1512A](codeforces/1512A-spy-detected.cpp) |
 | Math | 22 | [4A](codeforces/4A-watermelon.cpp), [50A](codeforces/50A-domino-piling.cpp), [546A](codeforces/546A-soldier-and-bananas.cpp), [617A](codeforces/617A-elephant.cpp), [1352A](codeforces/1352A-sum-of-round-numbers.cpp), [1352B](codeforces/1352B-same-parity-summands.cpp), [1352C](codeforces/1352C-k-th-not-divisible-by-n.cpp), [2294B](codeforces/2294B-koshary-ii.cpp), [1335A](codeforces/1335A-candies-and-two-sisters.cpp), [1328A](codeforces/1328A-divisibility-problem.cpp), [1343A](codeforces/1343A-candies.cpp), [1324A](codeforces/1324A-yet-another-tetris-problem.cpp), [1360A](codeforces/1360A-minimal-square.cpp), [1353A](codeforces/1353A-most-unstable-array.cpp), [1374A](codeforces/1374A-required-remainder.cpp), [2295A](codeforces/2295A-keys-and-lockers.cpp), [1692F](codeforces/1692F-3sum.cpp), [2297B](codeforces/2297B-cut-by-gcd.cpp), [2297D1](codeforces/2297D1-add-and-protect-easy-version.cpp), [1433A](codeforces/1433A-boring-apartments.cpp), [1475A](codeforces/1475A-odd-divisor.cpp), [1409A](codeforces/1409A-yet-another-two-integers-problem.cpp) |
 | Prefix sums | 1 | [2294C](codeforces/2294C-double-split-experiment.cpp) |
 | Sliding window | 1 | [1692E](codeforces/1692E-binary-deque.cpp) |
 | Sorting | 3 | [339A](codeforces/339A-helpful-maths.cpp), [1399A](codeforces/1399A-remove-smallest.cpp), [1385A](codeforces/1385A-three-pairwise-maximums.cpp) |
-| Strings | 9 | [71A](codeforces/71A-way-too-long-words.cpp), [112A](codeforces/112A-petya-and-strings.cpp), [281A](codeforces/281A-word-capitalization.cpp), [266A](codeforces/266A-stones-on-the-table.cpp), [59A](codeforces/59A-word.cpp), [41A](codeforces/41A-translation.cpp), [2294A](codeforces/2294A-domino-string.cpp), [1367A](codeforces/1367A-short-substrings.cpp), [2293A](codeforces/2293A-sticky-key.cpp) |
+| Strings | 10 | [71A](codeforces/71A-way-too-long-words.cpp), [112A](codeforces/112A-petya-and-strings.cpp), [281A](codeforces/281A-word-capitalization.cpp), [266A](codeforces/266A-stones-on-the-table.cpp), [59A](codeforces/59A-word.cpp), [41A](codeforces/41A-translation.cpp), [2294A](codeforces/2294A-domino-string.cpp), [1367A](codeforces/1367A-short-substrings.cpp), [2293A](codeforces/2293A-sticky-key.cpp), [1703A](codeforces/1703A-yes-or-yes.cpp) |
 | Two pointers | 1 | [1352D](codeforces/1352D-alice-bob-and-candies.cpp) |
 
 ## How each solution is written
